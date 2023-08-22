@@ -34,8 +34,8 @@ Many of the List<> based methods were 2 orders of magnitude slower than HashSet<
 
 Dictionary of 10,000 randomly generated English words:
 
-|                      Method |    n_ |               Mean |           Error |          StdDev |     Gen0 | Allocated |
-|---------------------------- |------ |-------------------:|----------------:|----------------:|---------:|----------:|
+|                      Method |    n_ |               Mean |           Error |          StdDev |     Gen0 | Allocated | Improvement
+|---------------------------- |------ |-------------------:|----------------:|----------------:|---------:|----------:|-------------
 |          LookupHashSetLatin | 10000 |    382,906.8778 ns |   2,121.1773 ns |   1,880.3685 ns |        - |         - |
 |             LookupListLatin | 10000 | 70,192,141.9643 ns | 458,154.6772 ns | 406,142.1878 ns | 125.0000 |  400111 B |
 |       LookupListLatinSorted | 10000 |  9,477,638.9509 ns |  16,866.7909 ns |  14,951.9708 ns |        - |      14 B |
@@ -50,8 +50,8 @@ Dictionary of 10,000 randomly generated English words:
 
 Dictionary of 1,000 randomly generated English words:
 
-|                      Method |   n_ |      Mean |     Error |    StdDev |    Median |    Gen0 | Allocated |
-|---------------------------- |----- |----------:|----------:|----------:|----------:|--------:|----------:|
+|                      Method |   n_ |      Mean |     Error |    StdDev |    Median |    Gen0 | Allocated | Improvement
+|---------------------------- |----- |----------:|----------:|----------:|----------:|--------:|----------:|-------------
 |          LookupHashSetLatin | 1000 |  29.32 us |  0.585 us |  0.626 us |  29.44 us |       - |         - |
 |             LookupListLatin | 1000 | 759.15 us | 14.961 us | 13.995 us | 767.91 us | 12.6953 |   40001 B |
 |       LookupListLatinSorted | 1000 | 134.96 us |  2.254 us |  2.506 us | 134.95 us |       - |         - |
