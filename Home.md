@@ -64,7 +64,7 @@ Dictionary of 1,000 randomly generated English words:
 |  LookupTrieLatin64Optimized | 1000 |  61.98 us |  1.227 us |  1.638 us |  62.89 us |       - |         - |
 | LookupTrieLatin128Optimized | 1000 |  97.32 us |  1.570 us |  1.469 us |  98.10 us |       - |         - |
 
-Future investigation to include Asian words, which are stored as UTF8.  Likely, new optimizations will need to be found to outperform HashSet<> in this case.
+Future investigation to include Asian words, which are stored as UTF8.  Likely, new optimizations will need to be found to outperform HashSet<> in this case.  Other ideas:  grouping commonly found characters together in a node, which may be somewhat like compression.
 
 All benchmarks on 64 bit Windows 11 with Intel i5-10210U.
 
