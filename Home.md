@@ -44,13 +44,27 @@ Dictionary of 10,000 randomly generated English words:
 |       LookupListLatinSearch | 10000 |  1,682,981.6857 ns |   1,945.0574 ns |   1,624.2110 ns |        - |       2 B |
 |       LookupListLatinExists | 10000 | 22,548,744.1964 ns |  51,391.4583 ns |  45,557.1892 ns | 250.0000 |  880028 B |
 |           LookupTrieLatin32 | 10000 |    646,308.4766 ns |   4,986.7844 ns |   4,664.6413 ns |        - |       1 B |
-|  LookupTrieLatin32Optimized | 10000 |    241,814.4889 ns |   2,300.8491 ns |   2,152.2157 ns |        - |         - |  37% faster
+|  LookupTrieLatin32Optimized | 10000 |    241,814.4889 ns |   2,300.8491 ns |   2,152.2157 ns |        - |         - | ~37% faster
 |  LookupTrieLatin64Optimized | 10000 |          0.6068 ns |       0.0045 ns |       0.0042 ns |        - |         - |
 | LookupTrieLatin128Optimized | 10000 |    996,772.0285 ns |   2,596.1435 ns |   2,301.4136 ns |        - |       2 B |
 
 Dictionary of 1,000 randomly generated English words:
 
-<coming soon>
+|                      Method |   n_ |      Mean |     Error |    StdDev |    Median |    Gen0 | Allocated |
+|---------------------------- |----- |----------:|----------:|----------:|----------:|--------:|----------:|
+|          LookupHashSetLatin | 1000 |  29.32 us |  0.585 us |  0.626 us |  29.44 us |       - |         - |
+|             LookupListLatin | 1000 | 759.15 us | 14.961 us | 13.995 us | 767.91 us | 12.6953 |   40001 B |
+|       LookupListLatinSorted | 1000 | 134.96 us |  2.254 us |  2.506 us | 134.95 us |       - |         - |
+|        LookupListLatinArray | 1000 | 189.65 us |  3.666 us |  5.599 us | 190.24 us |       - |         - |
+|  LookupListLatinArraySearch | 1000 | 112.60 us |  2.241 us |  2.490 us | 113.47 us |       - |         - |
+|       LookupListLatinSearch | 1000 | 110.52 us |  1.606 us |  1.502 us | 111.11 us |       - |         - |
+|       LookupListLatinExists | 1000 | 254.89 us |  2.543 us |  2.379 us | 256.06 us | 27.8320 |   88000 B |
+|           LookupTrieLatin32 | 1000 |  61.95 us |  1.237 us |  1.889 us |  63.02 us |       - |         - |
+|  LookupTrieLatin32Optimized | 1000 |  20.85 us |  0.242 us |  0.226 us |  20.91 us |       - |         - | ~29% faster
+|  LookupTrieLatin64Optimized | 1000 |  61.98 us |  1.227 us |  1.638 us |  62.89 us |       - |         - |
+| LookupTrieLatin128Optimized | 1000 |  97.32 us |  1.570 us |  1.469 us |  98.10 us |       - |         - |
 
 Future investigation to include Asian words, which are stored as UTF8.  Likely, new optimizations will need to be found to outperform HashSet<> in this case.
+
+All benchmarks on 64 bit Windows 11 with Intel i5-10210U.
 
