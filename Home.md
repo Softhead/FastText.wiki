@@ -12,7 +12,7 @@ Several methods are investigated, including:
 - List<> converted to an Array<> and using Exists().
 - A simple 32 bit trie, allocating 26 wide bucket for each node.
 - An optimized 32 bit trie, allocating 2 different bucket widths for each node.
-- An optimized 64 bit trie.
+- An optimized 64 bit trie, allocating nodes based upon frequency of letter usage in English words.
 - An optimized 128 bit trie.
 
 Words are loaded from the source file into the class;  this was not benchmarked.  The benchmark consists of determining if each of the words is contained within the class.
