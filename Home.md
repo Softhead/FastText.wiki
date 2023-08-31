@@ -45,7 +45,6 @@ Dictionary of 10,000 randomly generated English words:
 |       LookupListLatinExists | 10000 | 22,548,744.1964 ns |  51,391.4583 ns |  45,557.1892 ns | 250.0000 |  880028 B |
 |           LookupTrieLatin32 | 10000 |    646,308.4766 ns |   4,986.7844 ns |   4,664.6413 ns |        - |       1 B |
 |  LookupTrieLatin32Optimized | 10000 |    241,814.4889 ns |   2,300.8491 ns |   2,152.2157 ns |        - |         - | ~37% faster
-|  LookupTrieLatin64Optimized | 10000 |          0.6068 ns |       0.0045 ns |       0.0042 ns |        - |         - |
 | LookupTrieLatin128Optimized | 10000 |    996,772.0285 ns |   2,596.1435 ns |   2,301.4136 ns |        - |       2 B |
 
 Dictionary of 1,000 randomly generated English words:
